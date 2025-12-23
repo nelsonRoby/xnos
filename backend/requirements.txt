@@ -1,0 +1,35 @@
+Django==3.2.20
+django-filter
+django-redis
+djangorestframework
+djangorestframework-jwt
+PyMySQL==1.1.1
+#mysqlclient==1.4.6
+pytz==2018.9
+redis==5.0.7
+requests
+six==1.15.0
+python-cas
+django-cas-ng
+
+## individual function
+gitpython
+drf_yasg
+xlrd==1.2.0
+filetype
+
+## third-part module
+tencentcloud-sdk-python
+cos-python-sdk-v5
+minio
+#netmiko
+
+### Celery
+celery==5.4.0
+django-celery-beat==2.6.0
+django-celery-results==2.5.1
+django-timezone-field==7.0
+flower==2.0.1
+
+## only Windows
+#eventlet==0.36.1
